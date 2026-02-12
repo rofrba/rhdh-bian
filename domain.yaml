@@ -1,0 +1,24 @@
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: operations-execution
+  title: Operations & Execution (BIAN)
+  description: Dominio BIAN encargado de la ejecución operativa. Incluye el dominio interno 'Captaciones' y 'Colocaciones'.
+  tags:
+    - bian-level-1
+    - captaciones
+    - colocaciones
+spec:
+  owner: banco-core-team
+---
+apiVersion: backstage.io/v1alpha1
+kind: Domain
+metadata:
+  name: risk-compliance
+  title: Risk & Compliance (BIAN)
+  description: Dominio BIAN encargado de la gestión de riesgos y cumplimiento normativo.
+  tags:
+    - bian-level-1
+    - auditoria
+spec:
+  owner: banco-core-team

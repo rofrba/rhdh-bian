@@ -1,0 +1,47 @@
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: accounts-api
+  title: Current Account Management API
+  description: API REST para consulta de saldos y movimientos de cuentas corrientes.
+spec:
+  type: openapi
+  lifecycle: production
+  owner: banco-core-team
+  system: current-account
+  definition: |
+    openapi: 3.0.0
+    info:
+      title: Accounts API
+      version: 1.0.0
+    paths:
+      /balance:
+        get:
+          summary: Obtener saldo
+          responses:
+            '200':
+              description: OK
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: audit-log-api
+  title: Audit Log API
+  description: API REST para consulta de registros de auditoría.
+spec:
+  type: openapi
+  lifecycle: production
+  owner: banco-core-team
+  system: audit
+  definition: |
+    openapi: 3.0.0
+    info:
+      title: Accounts API
+      version: 1.0.0
+    paths:
+      /audit-log:
+        get:
+          summary: Obtener registros de auditoría
+          responses:
+            '200':
+              description: OK

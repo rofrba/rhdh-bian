@@ -1,0 +1,26 @@
+# component.yaml
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ms-accounts-core
+  title: Microservicio Core de Cuentas
+  description: Servicio backend encargado de procesar transacciones de cuentas corrientes.
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    jira/project-key: CAPT
+    sonarqube.org/project-key: accounts-core
+  tags:
+    - java
+    - spring-boot
+    - mission-critical
+spec:
+  type: service
+  lifecycle: production
+  owner: banco-core-team
+  system: current-account
+  providesApis:
+    - accounts-api
+  consumesApis:
+    - audit-log-api
+  dependsOn:
+    - resource:accounts-db-prod

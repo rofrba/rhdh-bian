@@ -1,0 +1,26 @@
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: current-account
+  title: Current Account (BIAN Service Domain)
+  description: Sistema para la gestión de Cuentas Corrientes y sus ciclos de vida.
+  tags:
+    - bian-level-2
+    - deposits
+    - consumer
+spec:
+  owner: banco-core-team
+  domain: operations-execution
+---
+apiVersion: backstage.io/v1alpha1
+kind: System
+metadata:
+  name: audit
+  title: Audit (BIAN Service Domain)
+  description: Sistema para la gestión de registros de auditoría.
+  tags:
+    - bian-level-2
+    - audit
+spec:
+  owner: banco-core-team
+  domain: operations-execution

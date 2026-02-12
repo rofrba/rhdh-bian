@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: accounts-db-prod
+  title: Accounts PostgreSQL Master
+  description: Base de datos transaccional para saldos de cuentas corrientes.
+  tags:
+    - postgres
+    - rds
+    - aws
+spec:
+  type: database
+  owner: banco-core-team
+  system: current-account
